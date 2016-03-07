@@ -21,3 +21,6 @@
 * **Other options:** There are many other options to select. Please take time to explore these options. For example, click on the **_heart_** icon to "like" a task and show love to your fellow teammates. Or click on the **_..._** icon, then click on **Delete Task** to delete the currently selected task.
 * **Viewing tasks:** At the top-right of the project's task list, there is a drop-down menu to allow you to view certain tasks. For example, you can view uncompleted tasks, all tasks, tasks by due-date, etc.
 
+#### Dashboard and My Tasks
+* Click on the **_star_** icon next to the project's name at the top of the page to add the project to the dashboard. All star projects appear on the dashboard.
+* Click on **My Tasks** to view all tasks assigned to you. 
