@@ -7,8 +7,10 @@
 
 #### Create a project
 * Create a new project by clicking the **_plus_** icon to the left of **PROJECTS** in the navigation bar on the left-side of the webpage.
-* Make sure your project name is a hint of what the project is. Then add an in-depth description of the project.
-* Privacy should be set to ACMW.
+* **Project name/description:** Make sure your project name is a hint of what the project is. Then add an in-depth description of the project.
+* **Privacy:** Privacy should be set to ACMW.
+* **Other options:** The drop-down menu located to the left of the project's name provides various options. For example, the project's name/description can be edited by clicking **Edit Name & Description**.
+* **Archive:** Never delete a project, just archive it. This option is found in the other options drop-down menu.
 
 ####  Create a task or section
 * Click on the project name located in the navigation bar located on the left-hand side of the webpage.
