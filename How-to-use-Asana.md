@@ -23,4 +23,4 @@
 
 #### Dashboard and My Tasks
 * Click on the **_star_** icon next to the project's name at the top of the page to add the project to the dashboard. All star projects appear on the dashboard.
-* Click on **My Tasks** to view all tasks assigned to you. 
+* Click on **My Tasks** to view all tasks assigned to you. By doing **Tab+Y**, you can set a task to the "today" list.
