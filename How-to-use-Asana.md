@@ -26,7 +26,7 @@
 * **Sub-tasks:** Tasks can be broken down into sub-tasks by clicking the **_subtasks_** icon located above the task's name/description.
 * **Merging tasks:** If two tasks are really similar, they can be merged together to make a single task. Do this by clicking on the **_..._** icon located above the task's name/description, then clicking on **Merge Duplicate Tasks**.
 * **Other options:** There are many other options to select. Please take time to explore these options. For example, click on the **_heart_** icon to "like" a task and show love to your fellow teammates. Or click on the **_..._** icon, then click on **Delete Task** to delete the currently selected task.
-* **Viewing tasks:** At the top-right of the project's task list, there is a drop-down menu that allows you to view certain tasks. You can view uncompleted tasks, all tasks, tasks by due-date, and etc.
+* **Viewing tasks:** At the top-right of the project's task list, there is a drop-down menu that allows you to view certain tasks. You can view uncompleted tasks, all tasks, tasks by due-date, etc.
 
 #### Dashboard and My Tasks
 * Click on the **_star_** icon next to the project's name at the top of the page to add the project to the dashboard. All starred projects will appear on the dashboard.
