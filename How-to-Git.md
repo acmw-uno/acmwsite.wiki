@@ -17,4 +17,4 @@
   * Give WorkSpace name the project name.  
   * Under _Clone from Git or Mercurial URL (optional)_ input `https://github.com/acmw-uno/the_repository_name.git`  
 
-Following the links for instructions and guidelines for [branching](https://github.com/acmw-uno/acmwsite/wiki/Branch-Process) and [committing](https://github.com/acmw-uno/acmwsite/wiki/How-to-commit)!
+**Following the links for instructions and guidelines for [branching](https://github.com/acmw-uno/acmwsite/wiki/Branch-Process) and [committing](https://github.com/acmw-uno/acmwsite/wiki/How-to-commit)!**
