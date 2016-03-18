@@ -13,7 +13,7 @@ When you are ready to push, the **newly created branch needs to be made remote:*
 Once the branch is pushed up to the remote repo you can just use `git push`.
 
 ### Pull Request
-Once you complete your task, **make a pull request (PR) to have your branch merged into master:** `base master from <your branch name>`.
+Once you complete your task, **make a pull request (PR) via GitHub to have your branch merged into master:** `base master from <your branch name>`.
 A peer will review the request and leave comments for changes if necessary or merge the branch into master. 
 #### Never merge your own branch into master!
 
